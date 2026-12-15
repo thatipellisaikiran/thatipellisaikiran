@@ -117,6 +117,8 @@ I am growing into the **Forward Deployed Engineer** role by building depth in:
 - [Email](mailto:thatipelli.saikiran@gmail.com)
 - [GitHub](https://github.com/thatipellisaikiran)
 
+---
+
 <p align="center">
   ⭐ Thanks for visiting my profile ⭐<br/>
   Happy Coding 🚀
