@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm Saikiran Thatipelli</h1>
 
-**AI Engineer in training for Forward Deployed Engineering**
+**AI Engineering & Agentic Systems | Forward Deployed Engineering Focus**
 
 I build practical AI applications across retrieval, agents, voice, APIs, databases, and cloud-integrated systems. I am currently developing my skills in **Forward Deployed Engineering (FDE)**: understanding real user problems, integrating AI systems into existing workflows, and taking solutions toward reliable production deployment.
 
