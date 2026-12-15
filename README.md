@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/120194413?v=4" width="180" alt="Saikiran Thatipelli" />
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Developer coding" />
 </p>
 
 <h1 align="center">Hi, I'm Saikiran Thatipelli</h1>
