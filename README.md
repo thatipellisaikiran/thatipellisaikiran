@@ -68,6 +68,7 @@ I am growing into the **Forward Deployed Engineer** role by building depth in:
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python" title="Python" />
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" height="48" alt="Generative AI" title="Generative AI" />
   <img src="https://cdn.simpleicons.org/langchain/1C3C3C" height="48" alt="LangChain" title="LangChain" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="48" alt="Scikit-learn" title="Scikit-learn" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch" title="PyTorch" />
