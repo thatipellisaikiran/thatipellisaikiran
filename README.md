@@ -116,3 +116,8 @@ I am growing into the **Forward Deployed Engineer** role by building depth in:
 - [LinkedIn](https://linkedin.com/in/thatipelli-saikiran-575334232)
 - [Email](mailto:thatipelli.saikiran@gmail.com)
 - [GitHub](https://github.com/thatipellisaikiran)
+
+<p align="center">
+  ⭐ Thanks for visiting my profile ⭐<br/>
+  Happy Coding 🚀
+</p>
