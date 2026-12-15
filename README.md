@@ -1,102 +1,110 @@
-<h1 align="center">Hey 👋 What's Up?</h1>
+# Hi, I'm Saikiran Thatipelli
 
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+**Software & AI Engineer in training for Forward Deployed Engineering**
 
-# 👋 Hi, I'm Thatipelli Sai Kiran  
+I build practical AI applications across retrieval, agents, voice, APIs, databases, and cloud-integrated systems. I am currently developing my skills in **Forward Deployed Engineering (FDE)**: understanding real user problems, integrating AI systems into existing workflows, and taking solutions toward reliable production deployment.
 
----
+My recent hands-on work includes a multi-agent RAG platform, an MCP/DSPM system, voice AI, and an end-to-end invoice automation platform. My foundation spans Python, data science, machine learning, NLP, web applications, SQL, Docker, and cloud services.
 
-## 👨‍💻 About Me  
-I'm a passionate **Data Scientist** who loves to transform raw data into meaningful insights and intelligent solutions.  
-With a strong background in **Machine Learning, Deep Learning, NLP, and Generative AI**, I focus on building data-driven applications that create real-world impact.  
+## Current Learning Focus
 
-💡 I enjoy solving complex problems, automating workflows, and crafting end-to-end AI systems — from data wrangling to deployment.
+I am growing into the **Forward Deployed Engineer** role by building depth in:
 
----
+- AI Engineering and Agentic AI
+- Generative AI and LLM applications
+- RAG systems and vector databases
+- Multi-agent orchestration and tool calling
+- Python, FastAPI, REST APIs, and MCP
+- PostgreSQL, pgvector, SQLAlchemy, and database architecture
+- Docker, containerized workflows, and CI/CD
+- AWS, Microsoft Azure, and Google Cloud Platform integrations
+- System integration and production-oriented deployment
+- Customer-focused problem solving and adapting technical solutions to real requirements
 
-## 🌟 Currently Exploring  
-- 🔭 Learning **Generative AI** and **Agentic AI**  
-- 💻 Passionate about **Data Science, Machine Learning, and NLP**  
-- 🎯 Goal: To become a skilled **Data Scientist** & **Gen AI Engineer**  
-- 🌱 Continuously improving my **analytical**, **ML**, and **automation** skills  
+## Featured Projects
 
----
+| Project | What it demonstrates |
+|---|---|
+| [InvoiceIQ](https://github.com/thatipellisaikiran/InvoiceIQ_FDE_Project) | A Python/FastAPI accounts-payable automation platform with React and TypeScript, PostgreSQL, Redis/RQ, SQLAlchemy, Alembic, Docker Compose, JWT security, GST reconciliation workflows, and Playwright E2E coverage. |
+| **LangGraph Enterprise AI Agent Platform** | A full-stack multi-agent RAG system using LangChain/LangGraph, FastAPI, Next.js, PostgreSQL with pgvector, async SQLAlchemy, streaming conversations, authentication, and tool calling. |
+| [TS Voice Assistant](https://github.com/thatipellisaikiran/Voice_AI) | A real-time voice AI agent using FastAPI WebSockets, Groq, Gemini, Edge TTS, low-latency audio streaming, interruption handling, and voice activity detection. |
+| [Igebra AI Platform / GapFinder AI](https://github.com/thatipellisaikiran/igebra-ai-platform) | An educational diagnostic and revision platform with strict RAG, FastAPI, React, TypeScript, Tailwind CSS, vector retrieval, citations, and Docker deployment. |
+| **AI MCP DSPM Platform** | A system of MCP gateways, agent governance, identity, registry, AI gateways, and data security posture management components, with Docker and deployment documentation. |
+| **Agent Force** | A Dockerized agent platform with FastAPI, AWS and Azure adapters, knowledge-base integration, and React/JavaScript interfaces. |
+| **AWS, Azure, and GCP Agent Projects** | Cloud-focused agent integrations for AWS Bedrock, Azure OpenAI, and Google Cloud Platform, built with Python and FastAPI. |
 
-## 🧠 Tech Stack & Tools  
+## AI & Data Projects
 
-<p align="center">
-  <!-- Python -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  
-  <!-- Statistics -->
-  <img src="https://img.shields.io/badge/Statistics-1E90FF?style=for-the-badge&logo=R&logoColor=white" alt="Statistics"/>
-  
-  <!-- Data Analytics -->
-  <img src="https://img.shields.io/badge/Data%20Analytics-4B8BBE?style=for-the-badge&logo=tableau&logoColor=white" alt="Data Analytics"/>
-  
-  <!-- Machine Learning -->
-  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Machine Learning"/>
-  
-  <!-- Deep Learning -->
-  <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning"/>
-  
-  <!-- Natural Language Processing -->
-  <img src="https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge&logo=spacy&logoColor=white" alt="Natural Language Processing"/>
-  
-  <!-- MS SQL Server -->
-  <img src="https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="MS SQL Server"/>
-  
-  <!-- Power BI -->
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-  
-  <!-- Generative AI -->
-  <img src="https://img.shields.io/badge/Generative%20AI-1D4ED8?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI"/>
-</p>
+- [Multi-PDF RAG Chatbot](https://github.com/thatipellisaikiran/Multi_PDF_RAG_Chatbot) - PDF ingestion, chunking, Azure OpenAI embeddings, Pinecone retrieval, FastAPI, and Streamlit.
+- [Financial Advisor Chatbot](https://github.com/thatipellisaikiran/Financial_Advisor_Chatbot) - Retrieval-based financial assistance with SmolAgents, Groq, ChromaDB, Hugging Face embeddings, and Streamlit.
+- [RAG with Cohere and Pinecone](https://github.com/thatipellisaikiran/RAG-with-pipecone-and-cohere) - Document RAG and interactive PDF querying with LangChain, Cohere, Pinecone, and Streamlit.
+- [Hugging Face LLM Chatbot](https://github.com/thatipellisaikiran/Huggingface_llm_chatbot) - LLM chat interface with Hugging Face inference and SQLite chat history.
+- [MCA Insight Engine](https://github.com/thatipellisaikiran/mca_insight_engine) - MCA data integration, analytics, Flask/FastAPI APIs, dashboards, and AI-assisted summaries.
+- [News Summarization & TTS](https://github.com/thatipellisaikiran/News-summarization-tts) - News retrieval, summarization, sentiment analysis, and Hindi text-to-speech.
+- [AI Agent Deep Research](https://github.com/thatipellisaikiran/AI-agent-based-Deep-Research) - Research-oriented AI agent experimentation.
+- [Financial Chatbot](https://github.com/thatipellisaikiran/Financialchatbot) - Conversational financial application.
+- [Stable Diffusion Model](https://github.com/thatipellisaikiran/Stable-Diffusion-Model) - Generative image model experimentation.
+- [ImagoAI](https://github.com/thatipellisaikiran/ImagoAI) - Image and AI notebook project.
 
----
+## Machine Learning & Data Science
 
-## 🚀 Projects & Interests  
-- 🤖 Building small **AI/ML models** to automate analytics workflows  
-- 📊 Exploring **data visualization** using Power BI & Python  
-- 🧩 Experimenting with **NLP**, **transformers**, and **chatbot models**  
-- ☁️ Learning **Azure** for model deployment  
+- [Fraud Detection](https://github.com/thatipellisaikiran/Fraud-Detection)
+- [Email Spam Detection](https://github.com/thatipellisaikiran/Email-Spam-Detection-Project)
+- [Fake News Detection](https://github.com/thatipellisaikiran/Fake-News-Detection-project)
+- [Uber Price Prediction](https://github.com/thatipellisaikiran/Uber-Price-Prediction)
+- [Vehicle Count Prediction](https://github.com/thatipellisaikiran/vehicle-count-project)
+- [Pixel Coordinate Prediction](https://github.com/thatipellisaikiran/Pixel_Coordinate_Prediction)
+- [BigMart Sales Data](https://github.com/thatipellisaikiran/BigMart_Sales_Data)
+- [Anime Face Generation with GANs](https://github.com/thatipellisaikiran/Anime_Face_Generation_using_GANs)
+- [EDA](https://github.com/thatipellisaikiran/EDA)
 
----
+## Technical Stack
 
-## 🌐 Connect With Me  
-<div align="center">
+**AI & NLP**
 
-  <!-- LinkedIn -->
-  <a href="https://linkedin.com/in/thatipelli-saikiran-575334232" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" alt="LinkedIn" />
-  </a>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-1D4ED8?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-  <!-- GitHub -->
-  <a href="https://github.com/thatipellisaikiran" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="30" alt="GitHub" />
-  </a>
+**Applications & APIs**
 
-  <!-- Gmail -->
-  <a href="mailto:thatipelli.saikiran@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" alt="Gmail" />
-  </a>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-</div>
+**Data & Infrastructure**
 
----
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-## 🧩 Fun Fact  
-> “I turn data into insights and insights into innovation.” 💡  
-
----
-
-⭐ **Thanks for visiting my profile!**  
-Let's connect and create something amazing together 🚀  
-
----
+## GitHub Activity
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=thatipellisaikiran&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thatipellisaikiran&layout=compact&theme=transparent&hide_border=true" alt="Top languages"/>
 </p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=thatipellisaikiran&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thatipellisaikiran&theme=github-compact&hide_border=true" alt="GitHub contribution activity"/>
+</p>
+
+## Connect
+
+- [LinkedIn](https://linkedin.com/in/thatipelli-saikiran-575334232)
+- [Email](mailto:thatipelli.saikiran@gmail.com)
+- [GitHub](https://github.com/thatipellisaikiran)
