@@ -1,4 +1,8 @@
-# Hi, I'm Saikiran Thatipelli
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/120194413?v=4" width="180" alt="Saikiran Thatipelli" />
+</p>
+
+<h1 align="center">Hi, I'm Saikiran Thatipelli</h1>
 
 **Software & AI Engineer in training for Forward Deployed Engineering**
 
